@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Proyecto: Pipeline completo de clasificación"
 sidebar_position: 4
 description: "Enunciado y guía paso a paso para desarrollar un proyecto completo de clasificación: EDA simplificado, preprocesamiento con Pipelines, entrenamiento con GridSearchCV y comparativa final de modelos."

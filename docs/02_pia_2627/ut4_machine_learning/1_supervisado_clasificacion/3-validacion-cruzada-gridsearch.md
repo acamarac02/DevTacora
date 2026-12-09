@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Validación Cruzada y Búsqueda de Hiperparámetros"
 sidebar_position: 3
 description: "Evaluación robusta de modelos mediante Cross-Validation y búsqueda sistemática de hiperparámetros con GridSearchCV."
