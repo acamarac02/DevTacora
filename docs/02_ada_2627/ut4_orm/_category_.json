@@ -1,0 +1,8 @@
+{
+  "label": "UT4. Mapeo Objeto-Relacional (ORM)",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "En esta unidad aprenderás a gestionar la persistencia de datos en Java mediante herramientas ORM con JPA, Hibernate y JPQL, aplicando el mapeo de entidades, relaciones, herencia y consultas orientadas a objetos sobre una arquitectura en capas."
+  }
+}
