@@ -40,7 +40,8 @@ docs/02_ada_2627/ut4_orm/
 ├── 2-entidades-y-crud-basico.md           # Sesión 1: Anotaciones básicas, arquitectura en 3 capas y CRUD con EntityManager
 ├── 3-relaciones-jpa.md                    # Sesión 2: Relaciones 1:1, 1:N, N:M y carga LAZY/EAGER
 ├── 4-herencia-y-ciclo-de-vida.md          # Sesión 3: Herencia Single Table y uso práctico de persist/merge/remove
-└── 5-consultas-jpql.md                    # Sesión 4: Consultas JPQL, filtros por relación, COUNT y DELETE masivo
+├── 5-consultas-jpql.md                    # Sesión 4: Consultas JPQL, filtros por relación, COUNT y DELETE masivo
+└── 6-git-github-classroom50.md            # Guía práctica de Git, GitHub y Classroom 50 (clase ↔ casa)
 ```
 
 </div>
